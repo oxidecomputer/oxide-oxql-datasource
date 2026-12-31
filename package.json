@@ -34,7 +34,7 @@
     "@typescript-eslint/eslint-plugin": "^8.75.0",
     "@typescript-eslint/parser": "^8.75.0",
     "copy-webpack-plugin": "^11.0.0",
-    "css-loader": "^6.7.3",
+    "css-loader": "^7.1.5",
     "eslint": "^9.39.2",
     "eslint-config-prettier": "^8.8.0",
     "eslint-plugin-jsdoc": "^46.8.0",
