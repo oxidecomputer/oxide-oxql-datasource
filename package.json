@@ -79,6 +79,7 @@
   },
   "packageManager": "npm@11.5.1",
   "overrides": {
-    "serialize-javascript": "^7.0.3"
+    "serialize-javascript": "^7.0.3",
+    "ua-parser-js@1.0.41": "1.0.42"
   }
 }
